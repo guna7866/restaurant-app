@@ -1,0 +1,32 @@
+.menu-item {
+  height: 100%;
+  padding: 0 6px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: rgb(77, 75, 75);
+  cursor: pointer;
+}
+
+.active-tab-text {
+  border-bottom: 4px solid rgb(237, 71, 38);
+  color: rgb(241, 122, 122);
+  height: 80px;
+}
+
+.tab-name {
+  font-size: 20px;
+  font-weight: 550;
+  min-width: 200px;
+  max-width: 250px;
+  margin: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .tab-name {
+    font-size: 18px;
+  }
+}

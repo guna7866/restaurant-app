@@ -1,0 +1,126 @@
+.cart-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 16px #eaebed;
+}
+
+@media (min-width: 768px) {
+  .cart-item {
+    padding: 24px 48px 24px 36px;
+    margin-bottom: 32px;
+  }
+}
+
+.cart-product-image {
+  width: 96px;
+  height: 96px;
+  border-radius: 4px;
+}
+
+.cart-item-details-container {
+  margin-left: 16px;
+}
+
+@media (min-width: 768px) {
+  .cart-item-details-container {
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+  }
+  .cart-product-title-brand-container {
+    width: 250px;
+  }
+}
+
+.cart-product-title {
+  font: 500 12px Roboto;
+  color: #171f46;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .cart-product-title {
+    font-size: 20px;
+  }
+  .cart-calories {
+    font-size: 16px;
+    font-weight: 530;
+    color: #f68c21;
+  }
+}
+
+.cart-product-brand {
+  font: 10px Roboto;
+  color: #64748b;
+}
+
+.cart-quantity-container {
+  display: flex;
+  align-items: center;
+}
+
+.quantity-controller-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.cart-quantity {
+  font: 500 12px Roboto;
+  color: #52606d;
+  margin: 8px;
+}
+
+@media (min-width: 768px) {
+  .cart-quantity {
+    font-size: 18px;
+    margin: 0 16px;
+  }
+}
+
+.total-price-remove-container {
+  display: flex;
+  align-items: center;
+}
+
+.cart-total-price {
+  font: 500 16px Roboto;
+  color: #0b69ff;
+  min-width: 100px;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .cart-total-price {
+    font-size: 18px;
+  }
+  .remove-button {
+    display: none;
+  }
+}
+
+.remove-button,
+.delete-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.remove-button {
+  font-size: 10px;
+  color: #334155;
+  line-height: 16px;
+}
+
+.delete-button {
+  margin-left: 32px;
+}
+
+@media (max-width: 767px) {
+  .delete-button {
+    display: none;
+  }
+}

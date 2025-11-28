@@ -1,0 +1,174 @@
+.dish-item-card {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 2px solid #9d9898;
+  border-radius: 10px;
+}
+
+.dish-name-container {
+  display: flex;
+}
+
+.box {
+  width: 30px;
+  height: 30px;
+  margin-top: 10px;
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgb(51, 114, 51);
+  background: #e4e2e2;
+  border-radius: 2px;
+}
+
+.high-rate-props {
+  border-color: red;
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgb(51, 114, 51);
+}
+
+.high-rate-circle {
+  background: red;
+}
+
+.content-div {
+  padding: 5px 5px 5px 8px;
+}
+
+.name {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+.money {
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: 530;
+  color: rgb(48, 50, 50);
+}
+
+.description {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgb(148, 143, 143);
+}
+
+.qunatity-control-card {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 40px;
+  width: 150px;
+  padding: 0 5px;
+  background: green;
+  border-radius: 20px;
+}
+
+.control {
+  background: transparent;
+  color: white;
+  font-size: 18px;
+  border: none;
+  outline: none;
+}
+
+.qunatity {
+  font-size: 16px;
+  color: white;
+}
+
+.customization-text {
+  color: rgb(112, 112, 243);
+  font-weight: 500;
+}
+
+.not-availble {
+  font-size: 15px;
+  font-weight: 500;
+  color: rgb(248, 107, 107);
+}
+
+.calories-num {
+  font-size: 14px;
+  font-weight: 530;
+  color: rgb(246, 140, 33);
+  margin-bottom: 25px;
+}
+
+.calories-num-lg {
+  display: none;
+}
+
+.cal-img-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dish-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.add-to-cart {
+  width: 160px;
+  height: 40px;
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: rgb(235, 219, 5);
+  font-size: 14px;
+  font-weight: 530;
+  color: black;
+}
+
+/* ----------- MEDIA QUERIES ----------- */
+
+@media (min-width: 768px) {
+  .dish-item-card {
+    justify-content: space-between;
+  }
+
+  .calories-num-sm {
+    display: none;
+  }
+
+  .calories-num-lg {
+    display: flex;
+  }
+
+  .cal-img-card {
+    width: 30%;
+    justify-content: space-between;
+  }
+
+  .dish-img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .calories-num {
+    font-size: 18px;
+  }
+
+  .name {
+    font-size: 26px;
+    margin: 18px 0 0 20px;
+  }
+
+  .money,
+  .description {
+    font-size: 18px;
+  }
+}
